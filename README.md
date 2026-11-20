@@ -25,4 +25,4 @@ A rebuild of ttltech.ca in plain HTML, CSS and JavaScript, keeping Taboche's col
 3. Deploy: `npx vercel --prod`
    - When asked, choose your account, say no to linking an existing project, and name it `taboche-concept`.
 4. Vercel prints the live link, for example https://taboche-concept.vercel.app
-5. Tell me the link. I will put it into the Taboche email (it has a [CONCEPT LINK] placeholder) and run PageSpeed on it.
+5. Tell me the link. I will put it into the Taboche email (it has a https://taboche-concept.vercel.app placeholder) and run PageSpeed on it.
