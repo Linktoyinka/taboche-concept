@@ -4,7 +4,8 @@ A rebuild of ttltech.ca in plain HTML, CSS and JavaScript, keeping Taboche's col
 
 ## Folders
 - `site/` is the finished website. This is the folder you deploy.
-- `src/` holds the page bodies; `build.js` wraps them with the shared header and footer. After editing anything in `src/`, run `node build.js`.
+- `src/` holds the hand-written page bodies (home, services, payment integration). `build.js` adds the shared header and footer and generates inventory.html, the 8 category pages and the 9 brand pages from the product data. Run `node build.js` after any change.
+- Every URL from the current ttltech.ca sitemap exists here with the same file name, title and description, and each page has a canonical link to its ttltech.ca address.
 - `original/` is a copy of the current ttltech.ca pages and images, for reference only.
 
 ## What is new compared with ttltech.ca
@@ -16,7 +17,7 @@ A rebuild of ttltech.ca in plain HTML, CSS and JavaScript, keeping Taboche's col
 
 ## Safety built in
 - A yellow bar on every page says it is a design concept by Abdullahi Afolabi and links to the official site.
-- Every page has `noindex`, so Google will not list it or confuse it with ttltech.ca.
+- Every page has a canonical link to the matching ttltech.ca page, so search engines treat ttltech.ca as the original.
 - The contact form is not connected to their inbox; it shows a message instead of sending.
 
 ## Deploy to Vercel (you run these; they need your Vercel login)
