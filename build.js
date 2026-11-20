@@ -174,9 +174,9 @@ ${sprite}
   <a class="brand" href="index.html" aria-label="Taboche Technology home"><img src="img/brand/taboche-logo.png" alt="" width="48" height="48"><img src="img/brand/taboche-name.png" alt="Taboche Technology" width="107" height="34"></a>
   <nav class="nav" id="nav" aria-label="Main">
     <a href="index.html"${p.id === 'home' ? ' aria-current="page"' : ''}>Home</a>
-    <div class="nav-item"><button type="button" aria-expanded="false" aria-controls="m-products">Products ${I('chev')}</button>
+    <div class="nav-item"><a class="nav-link" href="inventory.html"${p.id === 'products' || p.id === 'brand' ? ' aria-current="page"' : ''}>Products</a><button class="nav-caret" type="button" aria-expanded="false" aria-controls="m-products" aria-label="Show product categories">${I('chev')}</button>
       <div class="mega" id="m-products">${cats.map((c) => `<a href="${c.file}"><img src="${c.thumb}" alt="" loading="lazy"><div><strong>${c.cat}</strong><span>${c.short}</span></div></a>`).join('')}<a class="mega-all" href="inventory.html">View all ${PRODUCTS.length} products</a></div></div>
-    <div class="nav-item"><button type="button" aria-expanded="false" aria-controls="m-services">Services ${I('chev')}</button>
+    <div class="nav-item"><a class="nav-link" href="services.html"${p.id === 'services' ? ' aria-current="page"' : ''}>Services</a><button class="nav-caret" type="button" aria-expanded="false" aria-controls="m-services" aria-label="Show services">${I('chev')}</button>
       <div class="mega small" id="m-services">${services.map((s) => `<a href="services.html#${s[0]}"><div><strong>${s[1]}</strong></div></a>`).join('')}<a href="payment-integration.html"><div><strong>Payment integration</strong><span>Connect your POS and payment terminal</span></div></a></div></div>
     <a href="payment-integration.html"${p.id === 'payments' ? ' aria-current="page"' : ''}>Payments</a>
     <a href="index.html#about">About</a>
