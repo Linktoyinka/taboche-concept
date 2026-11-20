@@ -52,28 +52,28 @@ const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 
 // Category pages keep the exact file names of the current ttltech.ca
 const cats = [
-  { file: 'pos-terminals.html', cat: 'POS terminals', short: 'Touch terminals for counters', thumb: 'img/products/hk578.jpg', photo: 'img/photos/touch.jpg',
+  { file: 'pos-terminals.html', cat: 'POS terminals', short: 'Touch terminals for counters', thumb: 'img/products/hk578.jpg', photo: 'img/photos/touch.webp',
     title: 'Touch Screen POS Terminals Regina SK | Taboche Technology', desc: 'Compare commercial touch screen POS terminals for retail, restaurants and service businesses. Taboche Technology provides equipment guidance and support in Regina, SK.',
     h1: 'POS and touch screen terminals', lead: 'Professional-grade terminals selected for reliable performance, flexible connectivity and everyday ease of use across retail, hospitality and service.' },
   { file: 'optima-apos-series.html', cat: 'Optima APOS series', short: 'All-in-one and mobile POS', thumb: 'img/products/apos-04.webp', photo: 'img/products/apos-04.webp',
     title: 'Optima APOS Series POS Systems Regina SK | Taboche Technology', desc: 'Explore Optima APOS handheld and touchscreen POS systems for retail, restaurants, kiosks and mobile businesses, with local guidance from Taboche Technology in Regina.',
     h1: 'Optima APOS series', lead: 'Five touchscreen and mobile POS options for checkout counters, hospitality, retail and service on the go. Compare form factor and built-in features, then talk to our Regina team about availability and setup.' },
-  { file: 'cash-registers.html', cat: 'Cash registers', short: 'Dependable ECRs', thumb: 'img/products/er-a900-series.jpg', photo: 'img/photos/cash.jpg',
+  { file: 'cash-registers.html', cat: 'Cash registers', short: 'Dependable ECRs', thumb: 'img/products/er-a900-series.jpg', photo: 'img/photos/cash.webp',
     title: 'Cash Registers &amp; ECR Systems Regina SK | Taboche Technology', desc: 'Explore commercial cash registers and ECR systems for Regina retail and food-service businesses, with local equipment guidance, setup and support from Taboche Technology.',
     h1: 'Cash registers for your business', lead: 'Commercial-grade cash registers for efficient transactions, clear reporting and dependable daily operation in retail and food service.' },
-  { file: 'printers-cash-drawers.html', cat: 'Printers and drawers', short: 'Receipt, label, kitchen', thumb: 'img/products/btp-r180ii.jpg', photo: 'img/photos/hero-pos.jpg',
+  { file: 'printers-cash-drawers.html', cat: 'Printers and drawers', short: 'Receipt, label, kitchen', thumb: 'img/products/btp-r180ii.jpg', photo: 'img/photos/hero-pos.webp',
     title: 'POS Printers &amp; Cash Drawers Regina SK | Taboche Technology', desc: 'Find receipt printers, label printers and secure cash drawers for Regina businesses. Taboche Technology helps match compatible POS hardware to your daily workflow.',
     h1: 'Printers and cash drawers', lead: 'Receipt, label and kitchen printing with secure cash drawers for complete checkout and back-of-house workflows.' },
-  { file: 'scales.html', cat: 'Scales', short: 'Retail, deli and portion', thumb: 'img/products/kpos-1530.jpg', photo: 'img/photos/scale.jpg',
+  { file: 'scales.html', cat: 'Scales', short: 'Retail, deli and portion', thumb: 'img/products/kpos-1530.jpg', photo: 'img/photos/scale.webp',
     title: 'Retail &amp; Deli Scales Regina SK | Taboche Technology', desc: 'Compare retail, deli, price-computing and POS interface scales for Regina businesses, with professional equipment guidance and support from Taboche Technology.',
     h1: 'Retail, deli and POS scales', lead: 'Accurate retail, deli, portion-control and POS-interface scales for weighing, price computing and label-based workflows.' },
-  { file: 'scanners.html', cat: 'Scanners', short: 'Handheld and presentation', thumb: 'img/products/voyager-1202g.jpg', photo: 'img/photos/scanner.jpg',
+  { file: 'scanners.html', cat: 'Scanners', short: 'Handheld and presentation', thumb: 'img/products/voyager-1202g.jpg', photo: 'img/photos/scanner.webp',
     title: 'Barcode Scanners Regina SK | Taboche Technology', desc: 'Shop handheld, wireless and presentation barcode scanners for Regina retail, warehouse and service operations, with local guidance from Taboche Technology.',
     h1: 'Barcode scanners', lead: 'Handheld, wireless and presentation scanners that improve speed and accuracy across checkout, warehouse and logistics work.' },
-  { file: 'customer-displays.html', cat: 'Customer displays', short: 'LCD, touch and VFD', thumb: 'img/products/vc220-vfd-display.jpg', photo: 'img/photos/display.jpg',
+  { file: 'customer-displays.html', cat: 'Customer displays', short: 'LCD, touch and VFD', thumb: 'img/products/vc220-vfd-display.jpg', photo: 'img/photos/display.webp',
     title: 'Customer Displays &amp; Touch Monitors Regina | Taboche Technology', desc: 'Explore customer-facing displays and touch monitors for clear checkout information and compatible POS installations in Regina, Saskatchewan.',
     h1: 'Customer displays and touch monitors', lead: 'Customer-facing LCD, touch and VFD displays for clear pricing, order confirmation and interactive checkout.' },
-  { file: 'receipt-labels-ribbons.html', cat: 'Paper and labels', short: 'Rolls, labels, ribbons', thumb: 'img/products/3-1-8-inch-215-foot-rolls.jpg', photo: 'img/photos/supplies.jpg',
+  { file: 'receipt-labels-ribbons.html', cat: 'Paper and labels', short: 'Rolls, labels, ribbons', thumb: 'img/products/3-1-8-inch-215-foot-rolls.jpg', photo: 'img/photos/supplies.webp',
     title: 'Receipt Paper, Labels &amp; Ribbons Regina | Taboche Technology', desc: 'Order compatible receipt paper, scale labels and printer ribbons for Regina POS systems, cash registers, receipt printers and retail scales.',
     h1: 'Receipt paper, labels and ribbons', lead: 'Compatible receipt rolls, scale labels and printer ribbons for clear output and dependable day-to-day operation.' }
 ];
@@ -152,12 +152,11 @@ const head = (p) => `<!doctype html>
 <meta property="og:title" content="${p.title}">
 <meta property="og:description" content="${p.desc}">
 <meta property="og:url" content="${SITE}${p.canonical || ''}">
-<meta property="og:image" content="img/photos/hero-pos.jpg">
+<meta property="og:image" content="img/photos/hero-pos.webp">
 <meta name="theme-color" content="#0d1626">
 <link rel="icon" type="image/png" href="img/brand/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/BebasNeue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Montserrat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 ${p.preload || ''}
 ${p.ld || ''}
@@ -236,7 +235,8 @@ const ctaBand = (h, p, label = 'Talk to our team') => `<section class="section" 
 
 const catLinks = (active) => `<div class="cat-toolbar"><div class="wrap"><nav class="filters" aria-label="Product categories"><a class="filter" href="inventory.html"${active === 'inventory' ? ' aria-current="page"' : ''}>All <em>${PRODUCTS.length}</em></a>${cats.map((c) => `<a class="filter" href="${c.file}"${active === c.file ? ' aria-current="page"' : ''}>${c.cat} <em>${PRODUCTS.filter((p) => p.cat === c.cat).length}</em></a>`).join('')}</nav><label class="search"><span class="sr-only">Search products</span>${I('search')}<input id="q" type="search" placeholder="Search model, brand or feature"></label></div></div>`;
 
-const pageHero = (img, trail, eyebrow, h1, lead, extra = '') => `<section class="page-hero"><img class="bg" src="${img}" alt="" fetchpriority="high"><div class="wrap">${crumbsHtml(trail)}<span class="eyebrow">${eyebrow}</span><h1 class="display">${h1}</h1><p class="lead">${lead}</p>${extra}</div></section>`;
+const srcset = (img) => img.startsWith('img/photos/') ? ` srcset="${img.replace('.webp', '-800.webp')} 800w, ${img} 1600w" sizes="100vw"` : '';
+const pageHero = (img, trail, eyebrow, h1, lead, extra = '') => `<section class="page-hero"><img class="bg" src="${img}"${srcset(img)} alt="" fetchpriority="high"><div class="wrap">${crumbsHtml(trail)}<span class="eyebrow">${eyebrow}</span><h1 class="display">${h1}</h1><p class="lead">${lead}</p>${extra}</div></section>`;
 
 // ---------- Generated pages ----------
 const generated = [];
@@ -244,10 +244,10 @@ const generated = [];
 // inventory.html
 {
   const trail = [['Home', 'index.html'], ['Inventory', 'inventory.html']];
-  const body = pageHero('img/photos/touch.jpg', trail, 'Taboche Technology inventory', 'Equipment for every counter',
+  const body = pageHero('img/photos/touch.webp', trail, 'Taboche Technology inventory', 'Equipment for every counter',
     `${PRODUCTS.length} commercial-grade products from SAM4S, HISTONE, Epson, Star Micronics, Zebra, Honeywell, KILOTECH and more. Compare features, download brochures and build a quote list. We confirm compatibility and availability for your setup.`) +
     `<section class="section tint" style="padding-bottom:56px"><div class="wrap"><div class="section-head reveal"><div><span class="eyebrow">Shop by category</span><h2 class="display">Eight categories, <span class="accent">one local team</span></h2></div><p class="lead">Every category has its own page with full details and brochures.</p></div>
-    <div class="cat-grid">${cats.map((c) => `<a class="cat-card${c.photo.includes('/products/') && !c.photo.includes('apos') ? ' product-bg' : ''} reveal" href="${c.file}"><img src="${c.file === 'printers-cash-drawers.html' ? c.thumb : c.photo}" alt="" loading="lazy"${c.file === 'printers-cash-drawers.html' ? ' style="object-fit:contain;padding:26px 26px 90px"' : ''}><div class="cat-body"><h3>${c.cat}</h3><span>${PRODUCTS.filter((p) => p.cat === c.cat).length} products ${I('arrow')}</span></div></a>`).join('')}</div></div></section>
+    <div class="cat-grid">${cats.map((c) => `<a class="cat-card${c.photo.includes('/products/') && !c.photo.includes('apos') ? ' product-bg' : ''} reveal" href="${c.file}"><img src="${c.file === 'printers-cash-drawers.html' ? c.thumb : c.photo.replace('.webp', c.photo.includes('/photos/') ? '-800.webp' : '.webp')}" alt="" loading="lazy"${c.file === 'printers-cash-drawers.html' ? ' style="object-fit:contain;padding:26px 26px 90px"' : ''}><div class="cat-body"><h3>${c.cat}</h3><span>${PRODUCTS.filter((p) => p.cat === c.cat).length} products ${I('arrow')}</span></div></a>`).join('')}</div></div></section>
     <section class="section" style="padding-top:64px"><div class="wrap"><div class="section-head reveal" style="margin-bottom:28px"><div><span class="eyebrow">Brands we carry</span><h2 class="display" style="font-size:2.6rem">Explore by brand</h2></div></div>
     <div class="brand-grid">${brands.map((b) => `<a class="brand-card reveal" href="${b.file}"><img src="${b.logo}" alt="${esc(b.name)} logo" loading="lazy"><span>${esc(b.name)}</span></a>`).join('')}</div></div></section>` +
     catLinks('inventory') +
@@ -275,7 +275,7 @@ for (const c of cats) {
 for (const b of brands) {
   const list = b.ids.map((id) => PRODUCTS.find((p) => p.id === id)).filter(Boolean);
   const trail = [['Home', 'index.html'], ['Inventory', 'inventory.html'], [b.name, b.file]];
-  const body = `<section class="page-hero brand-hero"><img class="bg" src="img/photos/hero-pos.jpg" alt="" fetchpriority="high"><div class="wrap brand-hero-grid"><div>${crumbsHtml(trail)}<span class="eyebrow">Taboche Technology ecosystem</span><h1 class="display">${esc(b.name)} solutions and equipment</h1><p class="lead">${b.lead}</p><div class="hero-actions"><a class="btn btn-primary" href="index.html#contact">Ask about ${esc(b.name)} ${I('arrow')}</a></div></div><div class="brand-logo-tile"><img src="${b.logo}" alt="${esc(b.name)} logo"></div></div></section>
+  const body = `<section class="page-hero brand-hero"><img class="bg" src="img/photos/hero-pos.webp" srcset="img/photos/hero-pos-800.webp 800w, img/photos/hero-pos.webp 1600w" sizes="100vw" alt="" fetchpriority="high"><div class="wrap brand-hero-grid"><div>${crumbsHtml(trail)}<span class="eyebrow">Taboche Technology ecosystem</span><h1 class="display">${esc(b.name)} solutions and equipment</h1><p class="lead">${b.lead}</p><div class="hero-actions"><a class="btn btn-primary" href="index.html#contact">Ask about ${esc(b.name)} ${I('arrow')}</a></div></div><div class="brand-logo-tile"><img src="${b.logo}" alt="${esc(b.name)} logo"></div></div></section>
     <section class="section" style="padding-top:56px"><div class="wrap">
       <div class="note reveal" style="margin-bottom:32px">${I('info')}<span><b>${list.length ? `${list.length} listed ${list.length === 1 ? 'model' : 'models'}.` : 'Application-based selection.'}</b> ${b.note}</span></div>
       ${list.length ? `<div class="product-grid" id="grid">${list.map(card).join('')}</div>` : `<div class="software-card reveal">${I('cpu')}<div><h3>${esc(b.name)} is configured for each business</h3><p>Rather than a fixed model list, we plan ${esc(b.name)} around your workflow, then confirm the right setup, licensing and compatible hardware with you.</p></div><a class="btn btn-dark" href="index.html#contact">Request a consultation ${I('arrow')}</a></div>`}
@@ -288,7 +288,7 @@ for (const b of brands) {
 
 // Hand-written pages from src/
 const handwritten = [
-  { file: 'index.html', id: 'home', canonical: '', title: 'Taboche Technology Regina | POS, Computer Repair &amp; IT', desc: 'Taboche Technology provides POS systems, computer repair, website design, networking, security cameras and cloud IT solutions for businesses in Regina, SK.', preload: '<link rel="preload" as="image" href="img/photos/hero-pos.jpg">', ld: localBusiness },
+  { file: 'index.html', id: 'home', canonical: '', title: 'Taboche Technology Regina | POS, Computer Repair &amp; IT', desc: 'Taboche Technology provides POS systems, computer repair, website design, networking, security cameras and cloud IT solutions for businesses in Regina, SK.', preload: '<link rel="preload" as="image" href="img/photos/hero-pos.webp" imagesrcset="img/photos/hero-pos-800.webp 800w, img/photos/hero-pos.webp 1600w" imagesizes="(max-width: 960px) 92vw, 560px">', ld: localBusiness },
   { file: 'services.html', id: 'services', canonical: 'services.html', title: 'Business Technology Services Regina | Taboche Technology', desc: 'Taboche Technology provides POS support, computer repair, websites, networking, security cameras and cloud solutions for Regina-area businesses.', ld: crumbsLd([['Home', 'index.html'], ['Services', 'services.html']]) },
   { file: 'payment-integration.html', id: 'payments', canonical: 'payment-integration.html', title: 'POS Payment Terminal Integration Regina | Taboche Technology', desc: 'Taboche Technology helps Regina-area businesses assess, configure and test compatible debit and credit terminal integrations with their POS systems.', ld: crumbsLd([['Home', 'index.html'], ['Services', 'services.html'], ['Payment integration', 'payment-integration.html']]) }
 ];
