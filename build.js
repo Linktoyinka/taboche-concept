@@ -174,9 +174,10 @@ ${sprite}
   <nav class="nav" id="nav" aria-label="Main">
     <a href="index.html"${p.id === 'home' ? ' aria-current="page"' : ''}>Home</a>
     <div class="nav-item"><a class="nav-link" href="inventory.html"${p.id === 'products' || p.id === 'brand' ? ' aria-current="page"' : ''}>Products</a><button class="nav-caret" type="button" aria-expanded="false" aria-controls="m-products" aria-label="Show product categories">${I('chev')}</button>
-      <div class="mega" id="m-products">${cats.map((c) => `<a href="${c.file}"><img src="${c.thumb}" alt="" loading="lazy"><div><strong>${c.cat}</strong><span>${c.short}</span></div></a>`).join('')}<a class="mega-all" href="inventory.html">View all ${PRODUCTS.length} products</a></div></div>
+      <div class="mega" id="m-products">${cats.map((c) => `<a href="${c.file}"><img src="${c.thumb}" alt="" loading="lazy"><div><strong>${c.cat}</strong><span>${c.short}</span></div></a>`).join('')}<a class="mega-all" href="inventory.html">View all ${PRODUCTS.length} products</a><a class="mega-all" href="pos-builder.html">Build a POS setup for your business</a></div></div>
     <div class="nav-item"><a class="nav-link" href="services.html"${p.id === 'services' ? ' aria-current="page"' : ''}>Services</a><button class="nav-caret" type="button" aria-expanded="false" aria-controls="m-services" aria-label="Show services">${I('chev')}</button>
       <div class="mega small" id="m-services">${services.map((s) => `<a href="services.html#${s[0]}"><div><strong>${s[1]}</strong></div></a>`).join('')}<a href="payment-integration.html"><div><strong>Payment integration</strong><span>Connect your POS and payment terminal</span></div></a></div></div>
+    <a href="pos-builder.html"${p.id === 'builder' ? ' aria-current="page"' : ''}>POS builder</a>
     <a href="payment-integration.html"${p.id === 'payments' ? ' aria-current="page"' : ''}>Payments</a>
     <a href="index.html#about">About</a>
     <a href="index.html#contact">Contact</a>
@@ -290,6 +291,7 @@ for (const b of brands) {
 const handwritten = [
   { file: 'index.html', id: 'home', canonical: '', title: 'Taboche Technology Regina | POS, Computer Repair &amp; IT', desc: 'Taboche Technology provides POS systems, computer repair, website design, networking, security cameras and cloud IT solutions for businesses in Regina, SK.', preload: '<link rel="preload" as="image" href="img/photos/hero-pos.webp" imagesrcset="img/photos/hero-pos-800.webp 800w, img/photos/hero-pos.webp 1600w" imagesizes="(max-width: 960px) 92vw, 560px">', ld: localBusiness },
   { file: 'services.html', id: 'services', canonical: 'services.html', title: 'Business Technology Services Regina | Taboche Technology', desc: 'Taboche Technology provides POS support, computer repair, websites, networking, security cameras and cloud solutions for Regina-area businesses.', ld: crumbsLd([['Home', 'index.html'], ['Services', 'services.html']]) },
+  { file: 'pos-builder.html', id: 'builder', canonical: 'pos-builder.html', title: 'POS Setup Builder Regina | Taboche Technology', desc: 'Build a POS setup for your retail store, restaurant, grocery, wholesale counter or food truck from Taboche Technology equipment, then request a quote in Regina, SK.', ld: crumbsLd([['Home', 'index.html'], ['Inventory', 'inventory.html'], ['POS setup builder', 'pos-builder.html']]), scripts: '<script src="products-data.js" defer></script><script src="pos-builder.js" defer></script>' },
   { file: 'payment-integration.html', id: 'payments', canonical: 'payment-integration.html', title: 'POS Payment Terminal Integration Regina | Taboche Technology', desc: 'Taboche Technology helps Regina-area businesses assess, configure and test compatible debit and credit terminal integrations with their POS systems.', ld: crumbsLd([['Home', 'index.html'], ['Services', 'services.html'], ['Payment integration', 'payment-integration.html']]) }
 ];
 for (const p of handwritten) {
