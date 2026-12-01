@@ -87,6 +87,21 @@
     }
   } catch (e) {}
 
+  // A setup sent from the POS builder fills in the message, business type and needs
+  try {
+    const setup = JSON.parse(localStorage.getItem('ttl-quote-setup'));
+    if (setup && setup.text) {
+      const msg = form.elements.namedItem('message');
+      if (msg && !msg.value.trim()) msg.value = setup.text;
+      const map = { 'Retail store': 'Retail', 'Restaurant or café': 'Restaurant or deli', 'Grocery or market': 'Market', 'Wholesale or warehouse': 'Wholesale', 'Food truck or pop-up': 'Other', 'Small counter': 'Retail' };
+      const type = form.elements.namedItem('type');
+      if (type && !type.value && map[setup.type]) type.value = map[setup.type];
+      form.querySelectorAll('input[name="needs"]').forEach((c) => {
+        if (c.value === 'POS system' || (c.value === 'Payment integration' && setup.payments)) c.checked = true;
+      });
+    }
+  } catch (e) {}
+
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     status.hidden = true; status.className = 'form-status';
