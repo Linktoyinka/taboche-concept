@@ -2,3 +2,6 @@ original/
 node_modules/
 .vercel/
 *.log
+
+.vercel
+.env*
